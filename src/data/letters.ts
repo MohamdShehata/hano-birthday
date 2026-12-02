@@ -38,7 +38,7 @@ export const LETTERS: Letter[] = [
     title: 'What Your Smile Does to Me',
     paragraphs: [
       "Good morning, beautiful. Today I want to talk about your smile, and I want to be specific, because \"you have a beautiful smile\" is something anyone could say to anyone.",
-      "Your smile doesn't just happen on your face. It starts in your eyes first. I've watched it. There's this half-second where your eyes already know something is funny before the rest of you catches up. And when you really laugh, the kind that takes over your whole face, I forget whatever I was about to say.",
+      "Your smile doesn't just happen on your face. It starts in your eyes first. I've watched it. There's this tiny moment where your eyes already know something is funny before the rest of you catches up. And when you really laugh, the kind that takes over your whole face, I forget whatever I was about to say.",
       "Here's what your smile actually does: it fixes things. I can have the longest, most annoying day, the kind where everything goes wrong in small stupid ways, and then you smile at me, even through a screen, even in a picture, and the whole day just resets. I don't know how you do it. I'm not sure you even know you're doing it.",
       "So wherever you are while you read this, I hope something makes you smile today. And if nothing does, read this again and know that somewhere, a man is thinking about your smile and grinning at his phone like an idiot.",
       "That man is me, obviously.",
