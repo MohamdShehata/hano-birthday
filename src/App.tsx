@@ -84,6 +84,17 @@ export default function App() {
     [reading, opened, unlocked, notify, openLetter],
   );
 
+  // Development only: ?letter=N opens letter N directly (for screenshots/testing).
+  useEffect(() => {
+    if (!import.meta.env.DEV) return;
+    const d = Number(new URLSearchParams(window.location.search).get('letter'));
+    if (d >= 1 && d <= 7) {
+      setEntered(true);
+      if (d === 7) setCelebration({ fresh: false });
+      else setReading({ day: d, direction: 0, fresh: false });
+    }
+  }, []);
+
   // Lock page scroll while an overlay is open.
   const overlayOpen = envelopeDay !== null || reading !== null || celebration !== null;
   useEffect(() => {
