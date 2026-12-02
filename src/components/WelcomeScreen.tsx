@@ -38,8 +38,8 @@ export function WelcomeScreen({ onEnter }: { onEnter: () => void }) {
 
         <motion.h1
           className="mt-5 font-script text-5xl leading-[1.15] text-blush-700 sm:text-7xl"
-          initial={{ opacity: 0, clipPath: 'inset(0 100% 0 0)' }}
-          animate={{ opacity: 1, clipPath: 'inset(0 0% 0 0)' }}
+          initial={{ opacity: 0, clipPath: 'inset(-20% 100% -20% -10%)' }}
+          animate={{ opacity: 1, clipPath: 'inset(-20% -10% -20% -10%)' }}
           transition={{ delay: 1.1, duration: 2.2, ease: [0.4, 0, 0.2, 1] }}
         >
           A little something

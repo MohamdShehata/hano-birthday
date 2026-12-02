@@ -85,9 +85,9 @@ export function LetterPaper({ letter, animateText }: Props) {
       >
         <p className="font-display text-xl italic text-blush-700 sm:text-2xl">Forever yours,</p>
         <motion.p
-          className="mt-1 inline-block font-signature text-5xl text-blush-600 sm:text-6xl"
-          initial={{ clipPath: 'inset(0 100% 0 0)' }}
-          animate={{ clipPath: 'inset(0 0% 0 0)' }}
+          className="mt-1 inline-block px-2 py-1 font-signature text-5xl text-blush-600 sm:text-6xl"
+          initial={{ clipPath: 'inset(-30% 100% -30% -15%)' }}
+          animate={{ clipPath: 'inset(-30% -15% -30% -15%)' }}
           transition={{ delay: signatureDelay + 0.3, duration: 1.6, ease: 'easeInOut' }}
         >
           Shehata ❤️
